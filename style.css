@@ -1,0 +1,98 @@
+body {
+
+   /*  background-color: yellogreen; */
+
+  /*  background-image: url(DI23_000194211-m4_3.webp);  */
+background-size: cover;
+
+
+
+}
+
+h1 {
+    color: rgb(255, 0, 0);
+
+    background-color: aqua;
+}
+
+p {
+    color: blue;
+    background-color: brown;
+
+}
+
+#paragraph {
+
+
+    color: black;
+
+    background-color: white;
+}
+
+.headingstyle {
+
+    color: pink;
+
+    background-color: green;
+
+
+}
+
+div {
+
+background-color: yellow;
+
+opacity: 100%;
+
+padding-top: 50px;
+padding-bottom: 50px;
+padding-right: 50px;
+padding-left: 50px;
+
+}
+
+.dotted{
+
+    border-style: dotted;
+    width: 150px;
+
+}
+.solid{
+
+    border-style: solid;
+    height:40px ;
+}
+
+.double{
+
+    border-style: double;
+    color: red;
+}
+
+.inset {
+
+    border-style: inset;
+
+}
+
+
+.margins{
+
+border: 1px solid;
+margin-top: 50px;
+margin-bottom: 50px;
+margin-left: 80px;
+margin-right: 150px;
+
+}
+
+#boxmodels{
+background-color: lightblue;
+border: 15px solid rgb(240, 0, 0);
+width: 300px ;
+margin: 20px;
+padding: 50px;
+
+
+
+}
